@@ -2,7 +2,7 @@
 set -euo pipefail
 
 CONTAINER_NAME="${FORGEJO_CONTAINER_NAME:-forgejo}"
-IMAGE="${FORGEJO_IMAGE:-codeberg.org/forgejo/forgejo:latest}"
+IMAGE="${FORGEJO_IMAGE:-docker pull codeberg.org/forgejo/forgejo:17-rootless}"
 DATA_DIR="${FORGEJO_DATA_DIR:-$HOME/forgejo/data}"
 HTTP_PORT="${FORGEJO_HTTP_PORT:-6000}"
 SSH_PORT="${FORGEJO_SSH_PORT:-2222}"
